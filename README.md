@@ -34,7 +34,7 @@
 <!-- BGN_SECTION:activity -->
 | repo | visibility | description | commit count | push time |
 |:------|:------|:------|:------|:------|
-| [hexo-store](https://github.com/Casual-Ragnarok/hexo-store) | 非公开 | 仙境商城 | 651 | 2026-12-09 01:48:18 ![news](https://github.com/CasualRO/CasualRO/blob/master/imgs/new.gif) |
+| [ro-store-hexo](https://github.com/Casual-Ragnarok/ro-store-hexo) | 非公开 | 仙境商城 | 653 | 2026-12-12 03:32:18 ![news](https://github.com/CasualRO/CasualRO/blob/master/imgs/new.gif) |
 | [OldGame-Roms](https://github.com/EXP-Games/OldGame-Roms) | 公开 | 童年老游戏 ROMs | 2 | 2026-12-06 18:12:27  |
 | [Pokemon-Roms](https://github.com/EXP-Games/Pokemon-Roms) | 公开 | 口袋妖怪 模拟器 ROM 合集 | 1 | 2026-12-06 15:00:00  |
 | [ragexe-diff](https://github.com/Casual-Ragnarok/ragexe-diff) | 非公开 | RO 客户端 Ragexe diff 工具与存档（Nemo & Warp） | 55 | 2026-12-05 18:02:07  |
