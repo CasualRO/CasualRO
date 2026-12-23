@@ -34,12 +34,12 @@
 <!-- BGN_SECTION:activity -->
 | repo | visibility | description | commit count | push time |
 |:------|:------|:------|:------|:------|
-| [casual-ro-client-patch](https://github.com/Casual-Ragnarok/casual-ro-client-patch) | 非公开 | 仙境 RO 传说 - 随缘仙境客户端（补丁） | 1164 | 2026-12-21 16:38:57 ![news](https://github.com/CasualRO/CasualRO/blob/master/imgs/new.gif) |
+| [ragexe-diff](https://github.com/Casual-Ragnarok/ragexe-diff) | 非公开 | RO 客户端 Ragexe diff 工具与存档（Nemo & Warp） | 56 | 2026-12-22 17:01:53 ![news](https://github.com/CasualRO/CasualRO/blob/master/imgs/new.gif) |
+| [casual-ro-client-patch](https://github.com/Casual-Ragnarok/casual-ro-client-patch) | 非公开 | 仙境 RO 传说 - 随缘仙境客户端（补丁） | 1164 | 2026-12-21 16:38:57  |
 | [casual-ro-server](https://github.com/Casual-Ragnarok/casual-ro-server) | 非公开 | 随缘仙境 - 服务端源码 | 15 | 2026-12-14 15:54:56  |
 | [ro-store-hexo](https://github.com/Casual-Ragnarok/ro-store-hexo) | 非公开 | 仙境商城 | 653 | 2026-12-12 03:32:18  |
 | [OldGame-Roms](https://github.com/EXP-Games/OldGame-Roms) | 公开 | 童年老游戏 ROMs | 2 | 2026-12-06 18:12:27  |
 | [Pokemon-Roms](https://github.com/EXP-Games/Pokemon-Roms) | 公开 | 口袋妖怪 模拟器 ROM 合集 | 1 | 2026-12-06 15:00:00  |
-| [ragexe-diff](https://github.com/Casual-Ragnarok/ragexe-diff) | 非公开 | RO 客户端 Ragexe diff 工具与存档（Nemo & Warp） | 55 | 2026-12-05 18:02:07  |
 | [casual-ro-server-docker](https://github.com/Casual-Ragnarok/casual-ro-server-docker) | 非公开 | 仙境 RO 传说 - 随缘仙境服务端（docker） | 2204 | 2026-12-05 02:38:45  |
 | [ro-docs](https://github.com/Casual-Ragnarok/ro-docs) | 公开 | 仙境 RO 传说 - 历年资料收录 | 147 | 2026-12-02 06:32:29  |
 | [ro-single-server](https://github.com/Casual-Ragnarok/ro-single-server) | 公开 | 仙境 RO 传说 - 单机服务端（支持联机） | 392 | 2026-11-16 01:24:16  |
