@@ -34,7 +34,7 @@
 <!-- BGN_SECTION:activity -->
 | repo | visibility | description | commit count | push time |
 |:------|:------|:------|:------|:------|
-| [casual-ro-client-patch](https://github.com/Casual-Ragnarok/casual-ro-client-patch) | 非公开 | 仙境 RO 传说 - 随缘仙境客户端（补丁） | 1166 | 2026-12-27 14:34:04 ![news](https://github.com/CasualRO/CasualRO/blob/master/imgs/new.gif) |
+| [casual-ro-client-patch](https://github.com/Casual-Ragnarok/casual-ro-client-patch) | 非公开 | 仙境 RO 传说 - 随缘仙境客户端（补丁） | 1167 | 2026-12-28 17:08:22 ![news](https://github.com/CasualRO/CasualRO/blob/master/imgs/new.gif) |
 | [ragexe-diff](https://github.com/Casual-Ragnarok/ragexe-diff) | 非公开 | RO 客户端 Ragexe diff 工具与存档（Nemo & Warp） | 56 | 2026-12-22 17:01:53  |
 | [casual-ro-server](https://github.com/Casual-Ragnarok/casual-ro-server) | 非公开 | 随缘仙境 - 服务端源码 | 15 | 2026-12-14 15:54:56  |
 | [ro-store-hexo](https://github.com/Casual-Ragnarok/ro-store-hexo) | 非公开 | 仙境商城 | 653 | 2026-12-12 03:32:18  |
